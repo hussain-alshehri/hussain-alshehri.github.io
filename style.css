@@ -9,6 +9,9 @@ body{margin:0;font-family:Lato,Arial,sans-serif;font-size:16px;line-height:1.5;c
 .banner .wrap{padding-top:64px;padding-bottom:70px;text-align:center}
 .banner h1{margin:0;font-weight:300;font-size:clamp(2.3rem,6.2vw,4.6rem);line-height:1.15;letter-spacing:.01em}
 .bar{background:#2c343c}
+.bar .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:0 28px}
+.bar nav{background:none;display:flex;flex-wrap:wrap;gap:0 24px}
+.bar .name{font-weight:700}
 .bar a{display:inline-block;padding:13px 0;color:#fff;text-decoration:none}
 .bar a:hover{text-decoration:underline}
 main.wrap{padding-top:40px;padding-bottom:64px}
@@ -26,8 +29,12 @@ h3::before{content:"[" counter(p) "] "}
 h3{font-size:1.14rem;line-height:1.4;margin:32px 0 8px}
 p{margin:0 0 14px}
 a{color:#0b5c74}
+h2:target{text-decoration:underline;text-decoration-color:#0b5c74;text-decoration-thickness:3px;text-underline-offset:7px}
 h3 a{color:#111;text-decoration:none}
 h3 a:hover{color:#0b5c74;text-decoration:underline}
 a:focus-visible{outline:3px solid #6fb7c9;outline-offset:2px}
 .n{font-size:.9rem;color:#444;border-top:1px solid #ccc;padding-top:12px;margin-top:32px}
-@media(max-width:600px){.banner .wrap{padding-top:48px;padding-bottom:48px}main.wrap{padding-top:28px}nav .wrap{gap:0 20px}}
+.get{margin:22px 0 14px;display:flex;flex-wrap:wrap;align-items:center;gap:12px 20px}
+.btn{display:inline-block;background:#0b5c74;color:#fff;text-decoration:none;padding:11px 18px;border-radius:4px}
+.btn:hover{background:#084657}
+@media(max-width:600px){.bar .name{width:100%;padding-bottom:2px}.bar nav{gap:0 18px}.bar nav a{padding:8px 0 12px}.banner .wrap{padding-top:48px;padding-bottom:48px}main.wrap{padding-top:28px}nav .wrap{gap:0 20px}}
