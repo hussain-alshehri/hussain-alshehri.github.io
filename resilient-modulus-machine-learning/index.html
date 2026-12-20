@@ -28,14 +28,17 @@
 <link rel="icon" href="../favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="192x192" href="../icon-192.png">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
-<script>if(document.referrer.indexOf(location.origin+'/')===0)document.documentElement.className='in'</script>
+<script>if(document.referrer.indexOf(location.origin+'/')===0||(history.state&&history.state.in))document.documentElement.className='in'</script>
+<link rel="preload" href="../fonts/lato-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../fonts/lato-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../style.css">
 <script src="../zoom.js" defer></script>
+<script src="../smooth.js" defer></script>
 </head>
 <body class="solo">
-<header class="side"><div class="id"><a class="zoom" data-size="414x591" href="../images/hussain-ali-alshehri-large.jpg"><img src="../hussain-ali-alshehri.jpg" width="414" height="414" alt="Hussain Ali Alshehri"></a><a href="../">Hussain Ali Alshehri</a><p class="jobs"><span><b>Lecturer</b><i>, </i>King Faisal University</span><span><b>Ph.D. Student</b><i>, </i>Arizona State University</span></p></div><nav><a href="../">About</a><a href="../publications/" aria-current="page">Publications</a><a href="../conferences/">Conferences</a><a href="../awards/">Awards and Grants</a><a href="../certificates/">Certificates</a><a href="../teaching/">Teaching</a></nav></header>
+<header class="side"><div class="id"><a class="zoom" data-size="414x591" href="../images/hussain-ali-alshehri-large.jpg"><img src="../hussain-ali-alshehri.jpg" decoding="sync" width="414" height="414" alt="Hussain Ali Alshehri"></a><a href="../">Hussain Ali Alshehri</a><p class="jobs"><span><b>Lecturer</b><i>, </i>King Faisal University</span><span><b>Ph.D. Student</b><i>, </i>Arizona State University</span></p></div><nav><a href="../">About</a><a href="../publications/" aria-current="page">Publications</a><a href="../conferences/">Conferences</a><a href="../awards/">Awards and Grants</a><a href="../certificates/">Certificates</a><a href="../teaching/">Teaching</a></nav></header>
 <main class="wrap paper">
-<nav class="back"><a href="../publications/">All publications</a></nav>
+<p class="back"><a href="../publications/">All publications</a></p>
 <h1>Machine Learning Prediction of Resilient Modulus for Base and Subbase Pavement Layers</h1>
 <p><strong><a class="me" href="../">Hussain A. Alshehri</a></strong>, Kamil Kaloush, Jose R. Medina, Morshed W. Hasan, Mohammed Alhozaimy</p>
 <p><em>Arabian Journal for Science and Engineering</em>, 51, 5141–5174 (2026)</p>
