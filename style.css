@@ -173,3 +173,13 @@ main>h2+.three{margin-top:0}
 @media(min-width:821px) and (max-height:790px),(min-width:821px) and (max-width:1399px) and (max-height:840px){main.wrap{padding-top:22px;padding-bottom:10px;font-size:.9rem}main.paper{font-size:.865rem}.about .intro{font-size:.98rem;line-height:1.5;margin-bottom:8px}.about .links{margin-bottom:0}.about .l h2{font-size:1.15rem;margin:12px 0 4px}.about .edu+h2{margin-top:10px}.about .edu li,.about .latest li{margin-bottom:5px;line-height:1.4}main h1,.cards+h2.sec,main>h2.sec{font-size:1.4rem;margin-bottom:10px}.row,.papers .row{padding:9px 0}main>h2.sec{margin-top:18px}.rows+h2.sec,.feat+h2.sec{margin-top:9px}.feat .pair,.cards{padding-top:10px}.row h2,.row h3,.papers .row h2,.cards h3{font-size:1.02rem}.card .zoom{max-height:max(130px,calc((100vh - 410px)/2))}}
 @media(min-width:1600px) and (max-height:790px){.row.shot{grid-template-columns:200px minmax(0,1fr) 400px}.shots{padding-left:24px}.feat{grid-template-columns:minmax(0,1fr) 440px}}
 @media(min-width:821px) and (max-height:675px){main.wrap,main.paper,main.papers{padding-top:15px;padding-bottom:6px}.row,.papers .row{padding:7px 0}main>h2.sec{margin-top:13px}.about .edu li,.about .latest li{margin-bottom:3px;line-height:1.35}.about .l h2{margin:8px 0 3px}.card .zoom{max-height:max(110px,calc((100vh - 410px)/2))}.side{padding-top:14px}}
+html:not(.in) .solo{display:block}
+html:not(.in) .solo .side{display:none}
+html:not(.in) .solo main.wrap{max-width:1230px;margin:0 auto}
+.back{margin:0 0 18px}
+.me{color:#111;text-decoration:none}
+.me:hover{color:#0b5c74;text-decoration:underline}
+.solo .foot p:last-child{white-space:normal;margin-top:0}
+@media(min-width:821px) and (max-height:910px){.back{margin-bottom:10px}}
+@media(min-width:821px) and (max-height:790px),(min-width:821px) and (max-width:1399px) and (max-height:840px){.back{margin-bottom:5px}}
+@media(min-width:821px) and (max-height:675px){.back{margin-bottom:0}.paper .get{margin:7px 0}.paper .foot{margin-top:7px;padding-top:6px}main.paper{padding-top:11px}}
